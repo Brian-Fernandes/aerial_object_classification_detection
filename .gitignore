@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/
+datasets/
+*.zip
+*.tar.gz
+runs/
+.ipynb_checkpoints/

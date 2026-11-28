@@ -1,0 +1,4 @@
+Model,Test Accuracy,Macro Precision,Macro Recall,Macro F1-Score,Train Time (s)
+custom_cnn,0.8,0.812,0.7843,0.7895,143.37
+mobilenetv2,0.9721,0.9716,0.9716,0.9716,87.05
+efficientnetb0,0.9814,0.9811,0.9811,0.9811,124.2
