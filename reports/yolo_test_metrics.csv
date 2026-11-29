@@ -1,0 +1,2 @@
+Model,Precision,Recall,mAP@50,mAP@50-95,Bird_mAP50,Drone_mAP50
+YOLOv8n,0.8193,0.7733,0.8125,0.5177,0.7268,0.8983
