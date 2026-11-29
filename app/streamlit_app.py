@@ -32,14 +32,22 @@ def set_sky_background(image_path: str):
             background-repeat: no-repeat;
             background-attachment: fixed;
         }}
+        [data-testid="stHeader"],
+        [data-testid="stToolbar"],
+        [data-testid="stDecoration"] {{
+            background: transparent !important;
+            background-color: transparent !important;
+        }}
+        """
 
     st.markdown(
         f"""
         <style>
             {bg_layer}
             [data-testid="stSidebar"] {{
-                background-color: rgba(15, 23, 42, 0.95) !important;
-                border-right: 1px solid rgba(255, 255, 255, 0.1);
+                background-color: rgba(15, 23, 42, 0.40) !important;
+                backdrop-filter: blur(6px);
+                border-right: 1px solid rgba(255, 255, 255, 0.12);
             }}
             .metric-card {{
                 background-color: rgba(30, 41, 59, 0.85) !important;
