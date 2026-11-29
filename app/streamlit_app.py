@@ -166,7 +166,7 @@ else:
     # --------------------------------------------------------------------------
     st.subheader("📥 Upload Scene or Select Demo Asset")
 
-    ssample_options = {
+    sample_options = {
         "None (Upload my own image)": None,
         "🦅 Bird 01 — Puffin in Mid-Flight (Overcast Sky)": "assets/samples/bird/bird_01.jpg",
         "🦅 Bird 02 — Pigeon on Rooftop Ledge (Cityscape)": "assets/samples/bird/bird_02.jpg",
