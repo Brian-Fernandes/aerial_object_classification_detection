@@ -172,10 +172,10 @@ else:
         "🦅 Bird 02 — Pigeon on Rooftop Ledge (Cityscape)": "assets/samples/bird/bird_02.jpg",
         "🦅 Bird 03 — Songbird Perched in Foliage": "assets/samples/bird/bird_03.jpg",
         "🦅 Bird 04 — Hummingbird Hovering at Blossom": "assets/samples/bird/bird_04.jpg",
-        "🛸 Drone 01 — Quadcopter Underbelly (Overcast Sky & Treetops)": "assets/sample/drone/drone_01_2.jpg",
-        "🛸 Drone 02 — High-Speed Racing Drone Tracking Sports Car": "assets/sample/drone/drone_02_2.jpg",
-        "🛸 Drone 03 — Custom Heavy-Lift Drone (Outdoor Test)": "assets/sample/drone/drone_03_2.jpg",
-        "🛸 Drone 04 — White Quadcopter Hovering Near Woodland": "assets/sample/drone/drone_04.jpg",
+        "🛸 Drone 01 — Quadcopter Underbelly (Overcast Sky & Treetops)": "assets/samples/drone/drone_01_2.jpg",
+        "🛸 Drone 02 — High-Speed Racing Drone Tracking Sports Car": "assets/samples/drone/drone_02_2.jpg",
+        "🛸 Drone 03 — Custom Heavy-Lift Drone (Outdoor Test)": "assets/samples/drone/drone_03_2.jpg",
+        "🛸 Drone 04 — White Quadcopter Hovering Near Woodland": "assets/samples/drone/drone_04.jpg",
     }
 
     available_samples = {k: v for k, v in sample_options.items() if v is None or os.path.exists(v)}
