@@ -168,10 +168,10 @@ else:
 
     sample_options = {
         "None (Upload my own image)": None,
-        "Ambiguous Aerial Collage": "reports/plots/sample_images.png",
-        "YOLO Test Set Visual Case 0": "reports/plots/yolo/test_val_batch0_labels.jpg",
-        "YOLO Test Set Visual Case 1": "reports/plots/yolo/test_val_batch1_labels.jpg",
-        "YOLO Test Set Visual Case 2": "reports/plots/yolo/test_val_batch2_labels.jpg"
+        "Sample Drone (Clear Sky)": "assets/samples/drone_01.jpg",
+        "Sample Drone (Aerial Angle)": "assets/samples/drone_02.jpg",
+        "Sample Bird (In Flight)": "assets/samples/bird_01.jpg",
+        "Sample Bird (Perching / Sky)": "assets/samples/bird_02.jpg",
     }
 
     available_samples = {k: v for k, v in sample_options.items() if v is None or os.path.exists(v)}
