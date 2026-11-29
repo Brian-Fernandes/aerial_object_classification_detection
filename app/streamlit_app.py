@@ -168,13 +168,13 @@ else:
 
     ssample_options = {
         "None (Upload my own image)": None,
-        "🦅 Bird 01 — Puffin in Mid-Flight (Overcast Sky)": "assets/samples/bird_01.jpg",
-        "🦅 Bird 02 — Pigeon on Rooftop Ledge (Cityscape)": "assets/samples/bird_02.jpg",
-        "🦅 Bird 03 — Songbird Perched in Foliage": "assets/samples/bird_03.jpg",
-        "🦅 Bird 04 — Hummingbird Hovering at Blossom": "assets/samples/bird_04.jpg",
-        "🛸 Drone 01 — Quadcopter Underbelly (Blue Sky)": "assets/samples/drone_01.jpg",
-        "🛸 Drone 02 — Low-Altitude Backyard Drone with Streamers": "assets/samples/drone_02.jpg",
-        "🛸 Drone 03 — Industrial Aerial Inspection over Coastline": "assets/samples/drone_03.jpg",
+        "🦅 Bird 01 — Puffin in Mid-Flight (Overcast Sky)": "assets/samples/bird/bird_01.jpg",
+        "🦅 Bird 02 — Pigeon on Rooftop Ledge (Cityscape)": "assets/samples/bird/bird_02.jpg",
+        "🦅 Bird 03 — Songbird Perched in Foliage": "assets/samples/bird/bird_03.jpg",
+        "🦅 Bird 04 — Hummingbird Hovering at Blossom": "assets/samples/bird/bird_04.jpg",
+        "🛸 Drone 01 — Quadcopter Underbelly (Blue Sky)": "assets/samples/drone/drone_01.jpg",
+        "🛸 Drone 02 — Low-Altitude Backyard Drone with Streamers": "assets/samples/drone/drone_02.jpg",
+        "🛸 Drone 03 — Industrial Aerial Inspection over Coastline": "assets/samples/drone/drone_03.jpg",
     }
 
     available_samples = {k: v for k, v in sample_options.items() if v is None or os.path.exists(v)}
